@@ -1,0 +1,14 @@
+{
+  "name": "Lumina AI",
+  "description": "A high-performance, multimodal AI assistant with glassmorphic design and integrated image generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "multimodal_chat",
+    "image_generation",
+    "video_generation",
+    "voice_synthesis"
+  ]
+}
